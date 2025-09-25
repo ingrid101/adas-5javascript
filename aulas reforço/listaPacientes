@@ -1,0 +1,70 @@
+// Criar lista de Pacientes
+
+const listaPacientes = [
+
+{
+
+}
+    codigo: 1,
+    Nome: 'Sebastião',
+    convenio: Particular,
+    telefone: '47 97777-6666',
+    sexo: 'Feminino',
+
+    {,
+
+}
+    codigo: 2,
+    Nome: 'Joaquina',
+    convenio: Unimed,
+    telefone: '47 97777-6666',
+    sexo: 'Feminino',
+
+    {,
+
+}
+    codigo: 3,
+    Nome: 'Sebastião',
+    convenio: Particular,
+    telefone: '47 97777-6666',
+    sexo: 'Feminino',
+
+]
+
+
+function gerarlistaPacientes() {
+
+// Criando Vinculo entre a tabela no html e a constante no javascript
+    const tabelaPacientes = document.getElementById('tabelaPacientes'); 
+     
+    for (let paciente of listaPacientes) {
+        tabelaPacientes.innerHTML += '
+        <tr> 
+
+        <><td>${paciente.codigo}</td><td>${paciente.nome}</td><td>${paciente.convenio}</td><td>${paciente.telefone}</td><td>${paciente.sexo}</td><td>
+
+                <button class="btn btn-sucess">Editar</button>
+                <button class="btn btn-danger">Excluir</button>
+
+
+            </td></>
+
+        </tr>
+
+
+        
+        '
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
